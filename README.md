@@ -1,6 +1,6 @@
 # NovaTech Solutions
 
-Demo project for the **Advanced Claude Code** course on Pluralsight.
+Demo project for the **Advanced Claude Code** course on Pluralsight. Change
 
 ## Quick Start
 
